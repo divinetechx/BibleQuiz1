@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divinetech Bible Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <h1>✝️ Divinetech Bible Quiz ✝️</h1>
+        <p class="tagline">Test Your Knowledge of God's Word</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <button onclick="showSection('welcome')">Home</button>
+        <button onclick="showSection('quiz')">Quiz</button>
+        <button onclick="showSection('contact')">Contact</button>
+    </nav>
+
+    <div class="container">
+        <!-- Welcome Section -->
+        <div id="welcome" class="section active">
+            <div class="card welcome-card">
+                <h2>Welcome to the Ultimate Bible Quiz!</h2>
+                <p style="font-size: 1.2rem; margin: 1.5rem 0; color: #555;">
+                    Challenge yourself with questions from all 66 books of the Bible. 
+                    From Genesis to Revelation, test your biblical knowledge and grow in faith!
+                </p>
+                <p style="font-size: 1rem; color: #777;">
+                    📖 Questions covering Old & New Testament<br>
+                    ⏱️ Track your progress<br>
+                    🏆 Celebrate your knowledge of Scripture
+                </p>
+                <button class="start-btn" onclick="checkBornAgain()">Start Quiz Now! 🚀</button>
+            </div>
+        </div>
+
+        <!-- Quiz Section -->
+        <div id="quiz" class="section">
+            <div class="card">
+                <div class="score-display">
+                    Score: <span id="score">0</span> / <span id="total">0</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress"></div>
+                </div>
+                <div class="question-container">
+                    <div class="question-text" id="question"></div>
+                    <div class="options" id="options"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <div id="results" class="section">
+            <div class="card results-card">
+                <h2>🎉 Quiz Complete! 🎉</h2>
+                <p style="font-size: 1.3rem; margin-bottom: 1rem;">Your Final Score:</p>
+                <div class="final-score" id="finalScore">0/0</div>
+                <p id="resultMessage" style="font-size: 1.2rem; color: #555; margin: 1.5rem 0;"></p>
+                <button class="restart-btn" onclick="restartQuiz()">Take Quiz Again 🔄</button>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div id="contact" class="section">
+            <div class="card contact-card">
+                <h2>📞 Get In Touch</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <strong>WhatsApp:</strong><br>
+                            0556915283
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <strong>Developer:</strong><br>
+                            John Kpen Samson CEO Of DIVINETECH who Is A Graphics designing And A Software Engineer
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🙏</div>
+                        <div>
+                            <strong>Mission:</strong><br>
+                            Spreading God's Word through Technology
+                        </div>
+                    </div>
+                </div>
+                <button class="whatsapp-btn" onclick="openWhatsApp()">
+                    💬 Contact me on WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Born Again Modal -->
+    <div id="bornAgainModal" class="modal">
+        <div class="modal-content">
+            <h3>🙏 Are You Born Again?</h3>
+            <p>
+                "Jesus answered and said unto him, Verily, verily, I say unto thee, 
+                Except a man be born again, he cannot see the kingdom of God." - John 3:3
+            </p>
+            <p style="font-size: 1rem;">Have you accepted Jesus Christ as your Lord and Savior?</p>
+            <div class="modal-buttons">
+                <button class="modal-btn yes" onclick="bornAgainYes()">Yes, I Am ✝️</button>
+                <button class="modal-btn no" onclick="bornAgainNo()">Not Yet 🤲</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
